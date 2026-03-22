@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cinzel: "Cinzel", serif;
+  --font-great-vibes: "Great Vibes", cursive;
+  --font-lora: "Lora", serif;
+  
+  --color-gold-light: #f4e0a3;
+  --color-gold: #d4af37;
+  --color-gold-dark: #aa8c2c;
+  --color-maroon: #4a0e17;
+  --color-maroon-dark: #2d080e;
+  --color-cream: #fcf9f2;
+}
+
+body {
+  background-color: var(--color-maroon-dark);
+  color: var(--color-cream);
+  overflow-x: hidden;
+}
+
+/* Pola Batik Kawung (Elegan & Tradisional) */
+.bg-batik-kawung {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.15'%3E%3Cpath d='M30 30c0-8.284 6.716-15 15-15 8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15zm0 0c0-8.284-6.716-15-15-15C6.716 15 0 21.716 0 30c0 8.284 6.716 15 15 15 8.284 0 15-6.716 15-15zm0 0c0 8.284 6.716 15 15 15 8.284 0 15-6.716 15-15 0-8.284-6.716-15-15-15-8.284 0-15 6.716-15 15zm0 0c0 8.284-6.716 15-15 15C6.716 45 0 38.284 0 30c0-8.284 6.716-15 15-15 8.284 0 15 6.716 15 15z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-batik-kawung-light {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23d4af37' fill-opacity='0.08'%3E%3Cpath d='M30 30c0-8.284 6.716-15 15-15 8.284 0 15 6.716 15 15 0 8.284-6.716 15-15 15-8.284 0-15-6.716-15-15zm0 0c0-8.284-6.716-15-15-15C6.716 15 0 21.716 0 30c0 8.284 6.716 15 15 15 8.284 0 15-6.716 15-15zm0 0c0 8.284 6.716 15 15 15 8.284 0 15-6.716 15-15 0-8.284-6.716-15-15-15-8.284 0-15 6.716-15 15zm0 0c0 8.284-6.716 15-15 15C6.716 45 0 38.284 0 30c0-8.284 6.716-15 15-15 8.284 0 15 6.716 15 15z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Pola Truntum (Bermakna Cinta yang Tumbuh Kembali) */
+.bg-batik-truntum {
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d4af37' fill-opacity='0.12' fill-rule='evenodd'%3E%3Cpath d='M20 0l3 3-3 3-3-3 3-3zm0 34l3 3-3 3-3-3 3-3zM0 20l3-3 3 3-3 3-3-3zm34 0l3-3 3 3-3 3-3-3zm-14-6l4 4-4 4-4-4 4-4z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Hide scrollbar for cleaner look */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-maroon-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-dark);
+  border-radius: 4px;
+}
+
+.text-shadow-gold {
+  text-shadow: 0 2px 10px rgba(212, 175, 55, 0.5);
+}
+
+.glass-panel {
+  background: rgba(252, 249, 242, 0.9);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+}
